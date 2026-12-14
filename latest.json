@@ -1,10 +1,10 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "min_version": "1.0.0",
   "channel": "stable",
-  "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.0/ECorpBOS-Update-1.0.0.zip",
-  "sha256": "4df8ce6ff10bd38dcebe78362df376a6507d562c80467b667dd36dbe7dee3506",
-  "size": 928779,
-  "published_at": "2026-12-14T00:00:00Z",
-  "notes": "نسخهٔ ۱.۰.۰ — انتشار اولیهٔ کانال به‌روزرسانی آنلاین."
+  "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.1/ECorpBOS-Update-1.0.1.zip",
+  "sha256": "3acf7d80c140dbbf028e13ec73345f0d76b284578e7ce6df1638abb851a45779",
+  "size": 945000,
+  "published_at": "2026-12-14T02:08:44Z",
+  "notes": "نسخهٔ ۱.۰.۱ — به‌روزرسانی آنلاین از کانال گیت‌هاپ: صفحهٔ تنظیمات برای بررسی و نصب، نصب خودکار شبانه روی سرور، و بازگشت خودکار در صورت خطا."
 }
