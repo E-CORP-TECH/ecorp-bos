@@ -1,11 +1,11 @@
 {
-    "version": "1.0.5",
+    "version": "1.0.6",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.5/ECorpBOS-Update-1.0.5.zip",
-    "sha256": "a87fab9fe70a9f04d07c55e1918802c7983740eb1761a83ac197ecc8f4255b64",
-    "size": 1073381,
-    "notes": "جدول نتیجهٔ آخرین به‌روزرسانی در پایین صفحه تنظیمات، تمام‌عرض و با اطلاعات کامل‌تر (وضعیت، زمان، مدت، فایل و پشتیبان).",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.6/ECorpBOS-Update-1.0.6.zip",
+    "sha256": "c3d90085e44edc2572194bf0c79548242515d8c8818227f73083d93418d49378",
+    "size": 1074569,
+    "notes": "نصب به‌روزرسانی برای سوپر ادمین خودکار شد؛ job گیرکرده خودکار پاک می‌شود و نوار پیشرفت دیگر روی دانلود گیر نمی‌کند.",
     "published_at": "2026-12-14",
     "client": {
         "version": "2.2.0",
