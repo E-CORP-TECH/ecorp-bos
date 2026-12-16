@@ -1,16 +1,16 @@
 {
-    "version": "1.0.16",
+    "version": "1.0.17",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.16/DorsaTekBOS-Update-1.0.16.zip",
-    "sha256": "5c3c08f32a785b0a1f75294d5e2253647cee3ab41ea59dab6803010b642eb821",
-    "size": 2022401,
-    "notes": "نوار فیلتر همهٔ بخش‌ها یک‌دست شد: ورودی‌ها و دکمه‌ها هم‌ارتفاع و در یک خط قرار گرفتند؛ برچسب تاریخ‌ها بالای فیلد و دکمه‌های گزارش‌های حرفه‌ای هم‌تراز شدند.",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.17/DorsaTekBOS-Update-1.0.17.zip",
+    "sha256": "bd23d48f9ac07b0cd9ab73ec6cf1e974c625b6e4bf44c19b57c6eec56b5e2d7f",
+    "size": 2022410,
+    "notes": "دکمه‌های نوار فیلتر حالا با فیلدهای کنارشان (از جمله فیلدهای تاریخ) هم‌تراز شدند؛ خط تاریخ میلادی زیر فیلد تاریخ ارتفاع فیلد را بیشتر می‌کرد و حذف شد تا ردیف فیلترها یک‌دست بماند.",
     "published_at": "2026-12-16",
     "client": {
         "version": "2.4.0",
-        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.16/ECorpBOS-Launcher-2.4.0.exe",
-        "sha256": "d73dc4a9a6c21b6569d2b9f96b3fd59e8e0e798b153c183df1706acdc06ec786",
+        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.17/ECorpBOS-Launcher-2.4.0.exe",
+        "sha256": "c1264b5d2d60a9f5ac18b108d153a461727032f9c3a8ec0a5eac330bc2b91bfa",
         "size": 81920
     }
 }
