@@ -1,16 +1,16 @@
 {
-    "version": "1.0.13",
+    "version": "1.0.14",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.13/DorsaTekBOS-Update-1.0.13.zip",
-    "sha256": "cb6f3cae5ad67959bc2285d8ecf4a5ee0342face5371b2aeb3dd91b73be58882",
-    "size": 2017283,
-    "notes": "واحد پول «ریال» به فهرست واحدهای پول در تنظیمات کسب‌وکار اضافه شد. واحد پول در برچسب‌ها و نمونه‌های صفحهٔ اطلاعات کسب‌وکار هم‌راستا شد.",
-    "published_at": "2026-12-15",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.14/DorsaTekBOS-Update-1.0.14.zip",
+    "sha256": "72574d4783a50fe5e4097f172cdee16633a25b79e019d93545c1fc58a5369c0b",
+    "size": 2019299,
+    "notes": "جدول‌های گزارش‌های حرفه‌ای تمام‌عرض و کامل شدند و جمع هر بخش اضافه شد. لانچر نسخهٔ ۲.۳.۰ دیگر پنجرهٔ تکراری برنامه را باز نمی‌کند و همان پنجرهٔ باز را نمایش می‌دهد.",
+    "published_at": "2026-12-16",
     "client": {
-        "version": "2.2.0",
-        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.2/ECorpBOS-Launcher-2.2.0.exe",
-        "sha256": "1270dd6bb4a3b90ab2b66f16813541716b659a9b9f5a617a2b23dd71380f2b09",
-        "size": 94720
+        "version": "2.3.0",
+        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.14/ECorpBOS-Launcher-2.3.0.exe",
+        "sha256": "ec4462ed605d73ff8ead4728d75e496f89b5c2cac026015eb510acb2ec5ddd81",
+        "size": 79360
     }
 }
