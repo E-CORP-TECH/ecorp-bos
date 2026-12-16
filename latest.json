@@ -1,16 +1,16 @@
 {
-    "version": "1.0.14",
+    "version": "1.0.15",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.14/DorsaTekBOS-Update-1.0.14.zip",
-    "sha256": "72574d4783a50fe5e4097f172cdee16633a25b79e019d93545c1fc58a5369c0b",
-    "size": 2019299,
-    "notes": "جدول‌های گزارش‌های حرفه‌ای تمام‌عرض و کامل شدند و جمع هر بخش اضافه شد. لانچر نسخهٔ ۲.۳.۰ دیگر پنجرهٔ تکراری برنامه را باز نمی‌کند و همان پنجرهٔ باز را نمایش می‌دهد.",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.15/DorsaTekBOS-Update-1.0.15.zip",
+    "sha256": "0b9952ea2be14b99dfc5c2b4c0b5393d8282190ae263942f2019a611b1fa51ae",
+    "size": 2021952,
+    "notes": "جدول‌های گزارش‌های حرفه‌ای در ساختار قبلی خود کامل و هم‌عرض کارت شدند و ردیف‌های جمع حفظ شد. لانچر نسخهٔ ۲.۴.۰ در اجرای دوباره فقط همان پنجرهٔ باز برنامه را جلو می‌آورد و هنگام باز شدن مرورگر پنجرهٔ تکراری نمی‌سازد.",
     "published_at": "2026-12-16",
     "client": {
-        "version": "2.3.0",
-        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.14/ECorpBOS-Launcher-2.3.0.exe",
-        "sha256": "ec4462ed605d73ff8ead4728d75e496f89b5c2cac026015eb510acb2ec5ddd81",
-        "size": 79360
+        "version": "2.4.0",
+        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.15/ECorpBOS-Launcher-2.4.0.exe",
+        "sha256": "e2752485821332c2ae98d99a180a5632b50101172c19fcafc035d920b36c91f3",
+        "size": 81920
     }
 }
