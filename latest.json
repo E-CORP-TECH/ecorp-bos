@@ -1,16 +1,16 @@
 {
-    "version": "1.0.17",
+    "version": "1.0.18",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.17/DorsaTekBOS-Update-1.0.17.zip",
-    "sha256": "bd23d48f9ac07b0cd9ab73ec6cf1e974c625b6e4bf44c19b57c6eec56b5e2d7f",
-    "size": 2022410,
-    "notes": "دکمه‌های نوار فیلتر حالا با فیلدهای کنارشان (از جمله فیلدهای تاریخ) هم‌تراز شدند؛ خط تاریخ میلادی زیر فیلد تاریخ ارتفاع فیلد را بیشتر می‌کرد و حذف شد تا ردیف فیلترها یک‌دست بماند.",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.18/DorsaTekBOS-Update-1.0.18.zip",
+    "sha256": "edfd52efdedd4722cb41e2de1d1ad5a868e87bb5e91a3426b27044d78ef7bf15",
+    "size": 2022845,
+    "notes": "فعال‌سازی اعلان‌ها روی کلاینت درست شد: پنجرهٔ برنامه حالا با نوار آدرس باز می‌شود تا آیکن زنگ اجازهٔ اعلان‌ها دیده شود؛ دکمهٔ «فعال‌کردن اعلان‌ها» هم اگر پنجرهٔ اجازه نیاید، راهنمای آیکن زنگ را نشان می‌دهد و ساکت نمی‌ماند.",
     "published_at": "2026-12-16",
     "client": {
-        "version": "2.4.0",
-        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.17/ECorpBOS-Launcher-2.4.0.exe",
-        "sha256": "c1264b5d2d60a9f5ac18b108d153a461727032f9c3a8ec0a5eac330bc2b91bfa",
+        "version": "2.4.1",
+        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.18/ECorpBOS-Launcher-2.4.1.exe",
+        "sha256": "e6638d96f2b4545dd0315dcabff81f27cc5dc67f58ad379412bb9ec83e2b17f3",
         "size": 81920
     }
 }
