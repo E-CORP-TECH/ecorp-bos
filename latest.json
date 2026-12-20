@@ -1,16 +1,16 @@
 {
-    "version": "1.0.19",
+    "version": "1.0.20",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.19/DorsaTekBOS-Update-1.0.19.zip",
-    "sha256": "2012560560e3fb6d3ae3aa797f757c09d9cb4165e637626e902a4067fbb797b2",
-    "size": 2027271,
-    "notes": "رفع مشکل اتصال پس از تغییر IP مودم: لانچر سرور را روی IP جدید پیدا می‌کند؛ اگر گواهی سرور هنوز برای IP قبلی باشد، به‌جای گیر کردن روی پیام گواهی، تا به‌روز شدن خودکار گواهی صبر می‌کند و بعد برنامه را باز می‌کند. وظیفهٔ «DorsaTekBOS Address Refresh» روی سرور حالا هر دقیقه اجرا می‌شود و گواهی و آدرس را با IP جدید هماهنگ می‌کند. لانچر ۲.۵.۰.",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.20/DorsaTekBOS-Update-1.0.20.zip",
+    "sha256": "1db71b304eb2895ec8bca2e21217e9ec10945ac8ac022f7e92af0fe2c60e7fe2",
+    "size": 2031592,
+    "notes": "رفع کامل اتصال پس از تغییر IP مودم: لانچر در صورت دیدن گواهی متعلق به IP قبلی، از مسیر امن POST /refresh-address.php از سرور می‌خواهد وظیفهٔ رفرش گواهی را همان لحظه اجرا کند و بعد برنامه را خودکار باز می‌کند. اسکریپت رفرش حالا سرویس وب را با نام واقعی نصب (DorsaTekBOSWeb یا ECorpBOSWeb قدیمی) ری‌استارت می‌کند و نتیجه را در logs\\address-refresh.log می‌نویسد. لانچر ۲.۶.۰.",
     "published_at": "2026-12-20",
     "client": {
-        "version": "2.5.0",
-        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.19/ECorpBOS-Launcher-2.5.0.exe",
-        "sha256": "4d34d08e21988c97930aff9c7643fb716479dd25c6acd0a87f53b8fbde5986ee",
-        "size": 84992
+        "version": "2.6.0",
+        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.20/ECorpBOS-Launcher-2.6.0.exe",
+        "sha256": "5994c4ee3a405e64db00fb9376cef4015df18004c1c33cb06439391958d23dbe",
+        "size": 86016
     }
 }
