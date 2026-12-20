@@ -1,16 +1,16 @@
 {
-    "version": "1.0.20",
+    "version": "1.0.21",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.20/DorsaTekBOS-Update-1.0.20.zip",
-    "sha256": "1db71b304eb2895ec8bca2e21217e9ec10945ac8ac022f7e92af0fe2c60e7fe2",
-    "size": 2031592,
-    "notes": "رفع کامل اتصال پس از تغییر IP مودم: لانچر در صورت دیدن گواهی متعلق به IP قبلی، از مسیر امن POST /refresh-address.php از سرور می‌خواهد وظیفهٔ رفرش گواهی را همان لحظه اجرا کند و بعد برنامه را خودکار باز می‌کند. اسکریپت رفرش حالا سرویس وب را با نام واقعی نصب (DorsaTekBOSWeb یا ECorpBOSWeb قدیمی) ری‌استارت می‌کند و نتیجه را در logs\\address-refresh.log می‌نویسد. لانچر ۲.۶.۰.",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.21/DorsaTekBOS-Update-1.0.21.zip",
+    "sha256": "591b1b396b43a0a600c5db94cc7bb5daa7dcba8a171cc199fca05fbdb0a7440e",
+    "size": 2032224,
+    "notes": "برنامه دوباره در پنجرهٔ اپلیکیشنی (حالت --app، بدون نوار آدرس و زبانه‌ها) باز می‌شود. برای اینکه فعال‌کردن اعلان‌ها همچنان کار کند، دکمهٔ «فعال‌کردن اعلان‌ها» در حالت اپلیکیشنی یک پنجرهٔ کوچک مرورگر با نوار آدرس باز می‌کند تا اجازه گرفته شود و بعد خودکار بسته می‌شود. لانچر ۲.۶.۱.",
     "published_at": "2026-12-20",
     "client": {
-        "version": "2.6.0",
-        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.20/ECorpBOS-Launcher-2.6.0.exe",
-        "sha256": "5994c4ee3a405e64db00fb9376cef4015df18004c1c33cb06439391958d23dbe",
+        "version": "2.6.1",
+        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.21/ECorpBOS-Launcher-2.6.1.exe",
+        "sha256": "540867c5d0f7a9b1470037f583acd3d53e83b19240cf6fa6be59b13a1470ce94",
         "size": 86016
     }
 }
