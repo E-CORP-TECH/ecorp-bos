@@ -1,16 +1,16 @@
 {
-    "version": "1.0.22",
+    "version": "1.0.23",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.22/DorsaTekBOS-Update-1.0.22.zip",
-    "sha256": "0f227de5ae42c8af47f13cdc459e89f3e81d4a65c6863bfe47621ccc75026056",
-    "size": 2041008,
-    "notes": "به‌روزرسانی خودکار آدرس سرور پس از تغییر IP اصلاح شد: وظیفهٔ ویندوز به‌صورت SYSTEM با دسترسی مدیر ساخته می‌شود، در شروع ویندوز، ورود کاربر، هر دقیقه و هنگام اتصال شبکهٔ جدید اجرا می‌شود و محدودیت باتری ندارد. اگر اسکریپت بدون دسترسی مدیر اجرا شود، خودش دسترسی مدیر را می‌خواهد. اولین درخواست وب به IP جدید (از جمله health.php) هم رفرش گواهی را خودکار شروع می‌کند.",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.23/DorsaTekBOS-Update-1.0.23.zip",
+    "sha256": "fe05394c35d7da37c70a6055b198bc5c764d6062ef50da475170ebaacd4bf62a",
+    "size": 2041427,
+    "notes": "کارت داشبورد «مجموع فیش‌های کارتخوان» حالا جمع همهٔ فیش‌های ثبت‌شده را نشان می‌دهد (قبلاً فقط فیش‌های ماه جاری شمسی را جمع می‌زد و فیش‌های اول ماه میلادی را نشان نمی‌داد). جمع فیش‌های کارتخوان در گزارش‌ها و چاپ هم بررسی و تأیید شد.",
     "published_at": "2026-12-24",
     "client": {
         "version": "2.6.1",
-        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.22/ECorpBOS-Launcher-2.6.1.exe",
-        "sha256": "f787e67e3a9e1b4c11880a86367ce8bd2da5dd72277a68f5f1a10c08a9f13bbd",
+        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.23/ECorpBOS-Launcher-2.6.1.exe",
+        "sha256": "f61effdc8968ea14f581d14ec111ec70626eb2b40788a0762af74b94a6f889c6",
         "size": 86016
     }
 }
