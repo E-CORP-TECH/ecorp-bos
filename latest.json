@@ -1,16 +1,16 @@
 {
-    "version": "1.0.21",
+    "version": "1.0.22",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.21/DorsaTekBOS-Update-1.0.21.zip",
-    "sha256": "591b1b396b43a0a600c5db94cc7bb5daa7dcba8a171cc199fca05fbdb0a7440e",
-    "size": 2032224,
-    "notes": "برنامه دوباره در پنجرهٔ اپلیکیشنی (حالت --app، بدون نوار آدرس و زبانه‌ها) باز می‌شود. برای اینکه فعال‌کردن اعلان‌ها همچنان کار کند، دکمهٔ «فعال‌کردن اعلان‌ها» در حالت اپلیکیشنی یک پنجرهٔ کوچک مرورگر با نوار آدرس باز می‌کند تا اجازه گرفته شود و بعد خودکار بسته می‌شود. لانچر ۲.۶.۱.",
-    "published_at": "2026-12-20",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.22/DorsaTekBOS-Update-1.0.22.zip",
+    "sha256": "0f227de5ae42c8af47f13cdc459e89f3e81d4a65c6863bfe47621ccc75026056",
+    "size": 2041008,
+    "notes": "به‌روزرسانی خودکار آدرس سرور پس از تغییر IP اصلاح شد: وظیفهٔ ویندوز به‌صورت SYSTEM با دسترسی مدیر ساخته می‌شود، در شروع ویندوز، ورود کاربر، هر دقیقه و هنگام اتصال شبکهٔ جدید اجرا می‌شود و محدودیت باتری ندارد. اگر اسکریپت بدون دسترسی مدیر اجرا شود، خودش دسترسی مدیر را می‌خواهد. اولین درخواست وب به IP جدید (از جمله health.php) هم رفرش گواهی را خودکار شروع می‌کند.",
+    "published_at": "2026-12-24",
     "client": {
         "version": "2.6.1",
-        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.21/ECorpBOS-Launcher-2.6.1.exe",
-        "sha256": "540867c5d0f7a9b1470037f583acd3d53e83b19240cf6fa6be59b13a1470ce94",
+        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.22/ECorpBOS-Launcher-2.6.1.exe",
+        "sha256": "f787e67e3a9e1b4c11880a86367ce8bd2da5dd72277a68f5f1a10c08a9f13bbd",
         "size": 86016
     }
 }
