@@ -1,16 +1,16 @@
 {
-    "version": "1.0.24",
+    "version": "1.0.25",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.24/DorsaTekBOS-Update-1.0.24.zip",
-    "sha256": "10d9ca229b84436a61b18b09186b86db90b135a0cdd95e80988bb8efa0af3a98",
-    "size": 2053905,
-    "notes": "کارت مشتری اضافه شد: برای هر مشتری در فهرست مشتریان و صفحهٔ جزئیات مالی، دکمهٔ «چاپ کارت مشتری» هست. کارت در اندازهٔ کارت بانکی (۸۵.۶ × ۵۳.۹۸ میلی‌متر) با نام و شمارهٔ مشتری، موبایل، کد ملی، تاریخ عضویت و لوگو و اطلاعات کسب‌وکار چاپ می‌شود.",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.25/DorsaTekBOS-Update-1.0.25.zip",
+    "sha256": "16b089803d8f0b0befb574ee63e040cc369deb12e1acf4e773d3971ed7229a01",
+    "size": 2054623,
+    "notes": "پس‌زمینهٔ لوگو روی کارت مشتری خودکار شد: لوگوی روشن یا سفید روی کاشی سرمه‌ای، لوگوی تیره یا رنگی روی کاشی سفید، و لوگویی که خودش پس‌زمینه دارد بدون کاشی نمایش داده می‌شود.",
     "published_at": "2026-12-27",
     "client": {
         "version": "2.6.1",
-        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.24/ECorpBOS-Launcher-2.6.1.exe",
-        "sha256": "b5c9b3beecf9f221ea7aa56d0176f58fe514e46518f8ecc8ecc1bebd87d3a0a0",
+        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.25/ECorpBOS-Launcher-2.6.1.exe",
+        "sha256": "c84c766a147e9a2f3f6ec4ba37cfc28bfc9e48b9b0995b4b71452f1cdfaa19e7",
         "size": 86016
     }
 }
