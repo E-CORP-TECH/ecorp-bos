@@ -1,16 +1,16 @@
 {
-    "version": "1.0.26",
+    "version": "1.0.27",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.26/DorsaTekBOS-Update-1.0.26.zip",
-    "sha256": "6856e69a92f49cbbb7b3610957fe1b31d7c36a2f577cce377f184c4efc634315",
-    "size": 2054914,
-    "notes": "شمارهٔ مشتری روی کارت مشتری جدید شد: ترکیب حرف و عدد مثل DT-PHSD-UZJT که پشت‌سرهم نیست و برای تعداد زیاد مشتری هم یکتا می‌ماند.",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.27/DorsaTekBOS-Update-1.0.27.zip",
+    "sha256": "0c7b7825ee09285f78ae4680366948f26882ca9e4966e75d52a09b567f3cae2d",
+    "size": 2055559,
+    "notes": "کد مشتری حالا در فهرست مشتریان (زیر نام مشتری) و در سرصفحهٔ صفحهٔ جزئیات مالی نشان داده می‌شود. جست‌وجوی فهرست مشتریان هم کد مشتری را می‌شناسد.",
     "published_at": "2026-12-27",
     "client": {
         "version": "2.6.1",
-        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.26/ECorpBOS-Launcher-2.6.1.exe",
-        "sha256": "408c67d409cd058c26f1d34bba6e7f4b3931b9326eb7914e4fc192fb92f09b83",
+        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.27/ECorpBOS-Launcher-2.6.1.exe",
+        "sha256": "5f1482301895f607d53b887e7e2e0e38f641386c9e69fb24969e322bc0801bd4",
         "size": 86016
     }
 }
