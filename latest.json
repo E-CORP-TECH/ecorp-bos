@@ -1,16 +1,16 @@
 {
-    "version": "1.0.27",
+    "version": "1.0.28",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.27/DorsaTekBOS-Update-1.0.27.zip",
-    "sha256": "0c7b7825ee09285f78ae4680366948f26882ca9e4966e75d52a09b567f3cae2d",
-    "size": 2055559,
-    "notes": "کد مشتری حالا در فهرست مشتریان (زیر نام مشتری) و در سرصفحهٔ صفحهٔ جزئیات مالی نشان داده می‌شود. جست‌وجوی فهرست مشتریان هم کد مشتری را می‌شناسد.",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.28/DorsaTekBOS-Update-1.0.28.zip",
+    "sha256": "230ed8f93e8a82198387b33fe237dff0f2f35efd87b35a3d4d2bd9deb3310a82",
+    "size": 2056331,
+    "notes": "ثبت مشتری برای ثبت خدمات و کارها دیگر الزامی نیست؛ می‌توانید کار را بدون انتخاب یا ثبت مشتری ثبت کنید و مشتری را خالی بگذارید. برای پرداخت با کیف پول، انتخاب مشتری همچنان لازم است.",
     "published_at": "2026-12-27",
     "client": {
         "version": "2.6.1",
-        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.27/ECorpBOS-Launcher-2.6.1.exe",
-        "sha256": "5f1482301895f607d53b887e7e2e0e38f641386c9e69fb24969e322bc0801bd4",
+        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.28/ECorpBOS-Launcher-2.6.1.exe",
+        "sha256": "88da9b62daf9926eb0ab980e8f60c41ead6274668508ec4d6ec285b75b9afa13",
         "size": 86016
     }
 }
