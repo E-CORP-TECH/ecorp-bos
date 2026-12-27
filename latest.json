@@ -1,16 +1,16 @@
 {
-    "version": "1.0.25",
+    "version": "1.0.26",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.25/DorsaTekBOS-Update-1.0.25.zip",
-    "sha256": "16b089803d8f0b0befb574ee63e040cc369deb12e1acf4e773d3971ed7229a01",
-    "size": 2054623,
-    "notes": "پس‌زمینهٔ لوگو روی کارت مشتری خودکار شد: لوگوی روشن یا سفید روی کاشی سرمه‌ای، لوگوی تیره یا رنگی روی کاشی سفید، و لوگویی که خودش پس‌زمینه دارد بدون کاشی نمایش داده می‌شود.",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.26/DorsaTekBOS-Update-1.0.26.zip",
+    "sha256": "6856e69a92f49cbbb7b3610957fe1b31d7c36a2f577cce377f184c4efc634315",
+    "size": 2054914,
+    "notes": "شمارهٔ مشتری روی کارت مشتری جدید شد: ترکیب حرف و عدد مثل DT-PHSD-UZJT که پشت‌سرهم نیست و برای تعداد زیاد مشتری هم یکتا می‌ماند.",
     "published_at": "2026-12-27",
     "client": {
         "version": "2.6.1",
-        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.25/ECorpBOS-Launcher-2.6.1.exe",
-        "sha256": "c84c766a147e9a2f3f6ec4ba37cfc28bfc9e48b9b0995b4b71452f1cdfaa19e7",
+        "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.26/ECorpBOS-Launcher-2.6.1.exe",
+        "sha256": "408c67d409cd058c26f1d34bba6e7f4b3931b9326eb7914e4fc192fb92f09b83",
         "size": 86016
     }
 }
