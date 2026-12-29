@@ -1,12 +1,12 @@
 {
-    "version": "1.0.28",
+    "version": "1.0.29",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.28/DorsaTekBOS-Update-1.0.28.zip",
-    "sha256": "230ed8f93e8a82198387b33fe237dff0f2f35efd87b35a3d4d2bd9deb3310a82",
-    "size": 2056331,
-    "notes": "ثبت مشتری برای ثبت خدمات و کارها دیگر الزامی نیست؛ می‌توانید کار را بدون انتخاب یا ثبت مشتری ثبت کنید و مشتری را خالی بگذارید. برای پرداخت با کیف پول، انتخاب مشتری همچنان لازم است.",
-    "published_at": "2026-12-27",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.29/DorsaTekBOS-Update-1.0.29.zip",
+    "sha256": "507bc1dc71dbb6aa710b814f2d66d2400650cee210ac417d2e44c5f9cc41af81",
+    "size": 2057225,
+    "notes": "ثبت فیش کارتخوان با شماره مرجع تکراری دیگر ممکن نیست؛ سامانه فیش تکراری را هم هنگام ثبت جدید و هم هنگام ویرایش رد می‌کند و یکتایی شماره مرجع در دیتابیس هم تضمین شده است.",
+    "published_at": "2026-12-29",
     "client": {
         "version": "2.6.1",
         "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.28/ECorpBOS-Launcher-2.6.1.exe",
