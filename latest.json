@@ -1,12 +1,12 @@
 {
-    "version": "1.0.29",
+    "version": "1.1.29",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.29/DorsaTekBOS-Update-1.0.29.zip",
-    "sha256": "507bc1dc71dbb6aa710b814f2d66d2400650cee210ac417d2e44c5f9cc41af81",
-    "size": 2057225,
-    "notes": "ثبت فیش کارتخوان با شماره مرجع تکراری دیگر ممکن نیست؛ سامانه فیش تکراری را هم هنگام ثبت جدید و هم هنگام ویرایش رد می‌کند و یکتایی شماره مرجع در دیتابیس هم تضمین شده است.",
-    "published_at": "2026-12-29",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.1.29/DorsaTekBOS-Update-1.1.29.zip",
+    "sha256": "5211b7c726b2e12d7ee9ce148973b5fdc1b1603a259ff8c40cb877cb3dcb0fd8",
+    "size": 2032537,
+    "notes": "بازطراحی کامل رابط کاربری با هویت «Paper & Signal»: سایدبار مرکب تیره و سطوح کاغذی، جداول و فرم‌های خوانا، حالت روشن/تیره، بهبود دسترس‌پذیری و کیبورد، صفحهٔ ورود با پس‌زمینهٔ تیره و شبکهٔ خطی، اصلاح جای‌گیری منوهای کاربر و اعلان‌ها در RTL، و رفع ایرادهای گزارش ممیزی UI/UX.",
+    "published_at": "2026-12-30",
     "client": {
         "version": "2.6.1",
         "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.0.28/ECorpBOS-Launcher-2.6.1.exe",
