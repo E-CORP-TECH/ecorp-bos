@@ -1,11 +1,11 @@
 {
-    "version": "1.1.29",
+    "version": "1.1.30",
     "min_version": "1.0.0",
     "channel": "stable",
-    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.1.29/DorsaTekBOS-Update-1.1.29.zip",
-    "sha256": "5211b7c726b2e12d7ee9ce148973b5fdc1b1603a259ff8c40cb877cb3dcb0fd8",
-    "size": 2032537,
-    "notes": "بازطراحی کامل رابط کاربری با هویت «Paper & Signal»: سایدبار مرکب تیره و سطوح کاغذی، جداول و فرم‌های خوانا، حالت روشن/تیره، بهبود دسترس‌پذیری و کیبورد، صفحهٔ ورود با پس‌زمینهٔ تیره و شبکهٔ خطی، اصلاح جای‌گیری منوهای کاربر و اعلان‌ها در RTL، و رفع ایرادهای گزارش ممیزی UI/UX.",
+    "url": "https://github.com/E-CORP-TECH/ecorp-bos/releases/download/v1.1.30/DorsaTekBOS-Update-1.1.30.zip",
+    "sha256": "855fc1018197205f34d50cf41a757327763c77eced495632f405a074422bce51",
+    "size": 2023773,
+    "notes": "رفع سایهٔ ناخواستهٔ پس‌زمینهٔ دکمهٔ «ثبت فیش» در بخش فیش‌های کارتخوان (حذف سایهٔ نوار چسبان اقدامات فرم). سایر ویژگی‌های نسخهٔ ۱.۱.۲۹ بدون تغییر.",
     "published_at": "2026-12-30",
     "client": {
         "version": "2.6.1",
